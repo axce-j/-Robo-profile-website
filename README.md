@@ -1,10 +1,10 @@
 # Robot Profile Viewer
 
-A responsive single-page application built as part of my frontend development learning journey.
+A responsive robot profile application built with JavaScript and powered by data from a public API.
 
-This project was created to explore API consumption, asynchronous JavaScript, and modern frontend tooling. The application fetches robot profile data from a public API and presents it through an interactive and responsive user interface.
+I built this project to move beyond static websites and explore how frontend applications can consume external data, handle asynchronous operations, and dynamically update the user interface.
 
-It also marked several important milestones in my growth as a developer, including my first experience with Vite, the Fetch API, GitHub Actions workflows, and automated deployment using GitHub Pages.
+The project also introduced me to Vite, the Fetch API, GitHub Actions, and automated deployment through GitHub Pages, making it an important early milestone in my development journey.
 
 ## Live Demo
 
@@ -14,25 +14,37 @@ https://axce-j.github.io/-Robo-profile-website/
 
 ### Desktop View
 
-(Add screenshot)
-
 ### Robot Profiles
 
-(Add screenshot)
+### Loading State
 
 ### Mobile View
 
-(Add screenshot)
+## Demo Videos
+
+* Client Walkthrough: <url>
+* Architecture & Decisions: <url>
+* Developer Reflection: <url>
 
 ## Features
 
-* Responsive single-page application
-* Dynamic robot profiles fetched from a public API
-* Interactive profile display interface
-* Mobile-friendly design
-* Fast development environment powered by Vite
-* Automated deployment with GitHub Actions
-* GitHub Pages hosting
+### API-Driven Profiles
+
+*Dynamic data from an API*
+
+Robot profile information is retrieved from a public API using the browser's Fetch API rather than being hardcoded into the application. The returned data is processed and rendered dynamically within the interface.
+
+### Asynchronous Data Handling
+
+*Working with remote data*
+
+The application handles asynchronous requests and updates the interface based on data received from the API. This provided practical experience working with Promises and the flow of data between an external service and a frontend application.
+
+### Responsive Interface
+
+*Built for different screens*
+
+The interface adapts to different screen sizes while maintaining a straightforward profile browsing experience. Responsive styling was implemented with CSS to make the application usable on both desktop and mobile devices.
 
 ## Technologies Used
 
@@ -43,48 +55,33 @@ https://axce-j.github.io/-Robo-profile-website/
 * GitHub Actions
 * GitHub Pages
 
+## Architecture Highlights
+
+The most important architectural step in this project was moving from static page content to a data-driven frontend. Instead of storing robot profiles directly in the interface, the application requests the data from an external API and builds the displayed profiles from the response. This established an early foundation for understanding how frontend applications interact with external services.
+
+## Challenges
+
+* Working with asynchronous API requests and Promises.
+* Handling and rendering JSON data returned from an external service.
+* Updating the interface dynamically based on API responses.
+* Understanding the build and deployment process introduced by Vite and GitHub Actions.
+
 ## What I Learned
 
-During this project I gained experience with:
-
-* Consuming APIs using the Fetch API
-* Working with asynchronous JavaScript and Promises
-* Handling and displaying JSON data
-* Building responsive single-page applications
-* Managing application data from external sources
-* Using Vite as a modern frontend build tool
-* Creating CI/CD workflows with GitHub Actions
-* Automating deployments to GitHub Pages
+This project taught me how much more interactive a frontend becomes when its interface is driven by external data rather than static content.
 
 ## Looking Back
 
-This project represented an important transition from purely static websites to applications powered by external data and modern development tooling.
-
-Learning how to consume APIs, work with asynchronous data, and automate deployments significantly influenced my later approach to building scalable web applications and full-stack systems.
-
-Since completing this project, I have progressed into building larger systems involving:
-
-* Full-stack development
-* Authentication and authorization systems
-* AI-powered platforms
-* Database architecture
-* Cloud deployment
-* Scalable application design
-* Product development and system architecture
-
-I have intentionally preserved this repository as part of my development journey and as a record of my growth as a software engineer.
+The Robot Profile Viewer was an early turning point in my development journey because it was one of my first experiences making a frontend application communicate with something outside the browser. It helped me understand that building software is not just about creating interfaces, but also about handling the data and processes that make those interfaces useful. The project was simple, but the concepts introduced here became foundations for the more complex applications I built later.
 
 ## Future Improvements
 
-Potential future enhancements include:
-
 * Search and filtering functionality
-* Robot profile detail pages
-* Favorites and bookmarking
-* Pagination for large datasets
-* Error handling improvements
-* Loading state enhancements
-* Migration to a modern framework such as React
+* Robot profile detail views
+* Favorites or bookmarking
+* Pagination for larger datasets
+* Improved loading and error states
+* Migration to a component-based framework
 
 ## Author
 
